@@ -14,7 +14,6 @@ Atualmente venho estudando e desenvolvendo projetos práticos para consolidar mi
 - 💻 Foco atual em desenvolvimento backend com Python
 - 🧠 Estudando Flask, MySQL, SQL, Git/GitHub e boas práticas de desenvolvimento
 - 🛠️ Experiência com suporte técnico, infraestrutura, manutenção de computadores e apoio a eventos institucionais
-- 🤖 Interesse em automações, bots, integração com APIs e projetos IoT
 - 📚 Buscando evoluir constantemente em lógica, arquitetura backend, segurança e Clean Code
 
 ---
