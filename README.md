@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!# 👋 Olá, eu sou o João Cezar
 
@@ -61,9 +61,6 @@ Busco aprender não apenas a fazer o código funcionar, mas também a escrever c
 
 
 
-## 📫 Contato
-
-<div align="left">
 
 [![GitHub](https://img.shields.io/badge/GitHub-joaoCzr-181717?style=for-the-badge&logo=github)](https://github.com/joaoCzr)
 
